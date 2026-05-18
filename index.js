@@ -52,4 +52,9 @@ client.on('messageCreate', async (message) => {
   }
 });
 
+if (!TOKEN) {
+  console.error('DISCORD_BOT_TOKEN missing');
+  process.exit(1);
+}
+
 client.login(TOKEN);
